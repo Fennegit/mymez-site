@@ -45,6 +45,32 @@ body {
   font-weight: 600;
 }
 
+.brand-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand-mark {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--plum);
+  text-decoration: none;
+}
+
+/* Remove the duplicate border/margin from .topnav now that .brand-row handles it */
+.brand-row .topnav {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
 .topnav a {
   color: var(--plum);
   text-decoration: none;
